@@ -18,7 +18,7 @@
   "reel24": {
     "name": "Reel24",
     "upstream": "storytold/filmcraft",
-    "current": "v0.20.1"
+    "current": "v0.21.0"
   },
   "vector24": {
     "name": "Vector24",
@@ -33,16 +33,16 @@
   "slide24": {
     "name": "Slide24",
     "upstream": "storytold/deckcraft",
-    "current": "v0.19.1"
+    "current": "v0.20.0"
   },
   "cad24": {
     "name": "CAD24",
     "upstream": "storytold/cadcraft",
-    "current": "v0.20.1"
+    "current": "v0.21.0"
   },
   "sheet24": {
     "name": "Sheet24",
     "upstream": "storytold/gridcraft",
-    "current": "v0.19.1"
+    "current": "v0.20.0"
   }
 }
