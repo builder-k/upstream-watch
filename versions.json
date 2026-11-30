@@ -8,7 +8,7 @@
   "screen24": {
     "name": "Screen24",
     "upstream": "storytold/figcraft",
-    "current": "v0.18.1"
+    "current": "v0.19.0"
   },
   "paper24": {
     "name": "Paper24",
