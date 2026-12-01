@@ -13,7 +13,7 @@
   "paper24": {
     "name": "Paper24",
     "upstream": "storytold/pdfcraft",
-    "current": "v0.22.0"
+    "current": "v0.23.1"
   },
   "reel24": {
     "name": "Reel24",
@@ -23,7 +23,7 @@
   "vector24": {
     "name": "Vector24",
     "upstream": "storytold/vectorcraft",
-    "current": "v0.24.1"
+    "current": "v0.25.1"
   },
   "write24": {
     "name": "Write24",
