@@ -28,7 +28,7 @@
   "write24": {
     "name": "Write24",
     "upstream": "storytold/wordcraft",
-    "current": "v0.19.1"
+    "current": "v0.20.1"
   },
   "slide24": {
     "name": "Slide24",
