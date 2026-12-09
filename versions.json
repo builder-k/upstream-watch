@@ -3,7 +3,7 @@
   "pixel24": {
     "name": "Pixel24",
     "upstream": "storytold/photocraft",
-    "current": "v0.24.3"
+    "current": "v0.24.4"
   },
   "screen24": {
     "name": "Screen24",
