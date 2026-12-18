@@ -38,7 +38,7 @@
   "cad24": {
     "name": "CAD24",
     "upstream": "storytold/cadcraft",
-    "current": "v0.21.0"
+    "current": "v0.22.1"
   },
   "sheet24": {
     "name": "Sheet24",
